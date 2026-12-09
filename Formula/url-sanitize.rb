@@ -3,26 +3,26 @@ require "json"
 class UrlSanitize < Formula
   desc "Remove tracking parameters and unwrap tracking redirects from URLs"
   homepage "https://github.com/antonio-orionus/url-sanitize"
-  version "2.4.8"
+  version "2.4.9"
   license all_of: ["MIT", "LGPL-3.0-only", "MPL-2.0"]
 
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/antonio-orionus/url-sanitize/releases/download/v#{version}/url-sanitize-aarch64-apple-darwin.tar.gz"
-      sha256 "3fcfa209781c81afc6c69a2024cadac7d048d04afb50198f8373d73267a810c5"
+      sha256 "a3a5702179c1f3634a59960d41263a830ff619a1f3b1ce18718d72c9ebe6098b"
     elsif Hardware::CPU.intel?
       url "https://github.com/antonio-orionus/url-sanitize/releases/download/v#{version}/url-sanitize-x86_64-apple-darwin.tar.gz"
-      sha256 "e342b25345e252891818d18c44cf5a3a92bc8d247866bae48c2d1a4f2c2d4f06"
+      sha256 "e1740a3afa2c607f2b7e62b889d1da99fc7b7dbbb16687c157abaac9329e3091"
     else
       odie "unsupported macOS architecture"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/antonio-orionus/url-sanitize/releases/download/v#{version}/url-sanitize-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b703d11391f76a318e5d2a4692d1b8459dcd4a5783d44665e652f4894d0b224b"
+      sha256 "5868ce2cac080923f9c62f797f6b9fa998171b56dacfda2440ebcb58f4458d62"
     elsif Hardware::CPU.intel?
       url "https://github.com/antonio-orionus/url-sanitize/releases/download/v#{version}/url-sanitize-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "82935339f79679b72cf34c80ad1523eae6014752a142efa8d26c76aa47075c5a"
+      sha256 "d46783de8fbcb60e286f8cf31b0d34ad43920baa76c076c0d61859ae96f722af"
     else
       odie "unsupported Linux architecture"
     end
